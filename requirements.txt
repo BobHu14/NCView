@@ -1,0 +1,6 @@
+PyQt5>=5.15.10,<5.16
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+xarray>=2025.1
+netCDF4>=1.6.5
+cftime>=1.6
